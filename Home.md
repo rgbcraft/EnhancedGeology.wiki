@@ -70,10 +70,10 @@ Una parte interessante della geologia è la ricerca di materiali fissili, utili 
 
 La EnhGeo aggiunge alcune celle di combustibile e tutta la catena di arricchimento realistica partendo dall'uraninite (pechblenda)
 
-![image](https://user-images.githubusercontent.com/12469744/102709271-40dc0780-42a9-11eb-9e6f-d08fb6c92e91.png)
+![image](https://user-images.githubusercontent.com/12469744/102709278-476a7f00-42a9-11eb-88a7-9c8885991683.png)
 
 ## Altro
 
 Tutto ciò che non rientra nelle precedenti categorie.
 
-![image](https://user-images.githubusercontent.com/12469744/102709278-476a7f00-42a9-11eb-88a7-9c8885991683.png)
+![image](https://user-images.githubusercontent.com/12469744/102709271-40dc0780-42a9-11eb-9e6f-d08fb6c92e91.png)
