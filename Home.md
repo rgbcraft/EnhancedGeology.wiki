@@ -5,7 +5,7 @@ Enhanced Geology (in breve: EnhGeo) è una mod che aggiunge 11 nuovi tipi di roc
 La EnhGeo si interfaccia principalmente con Gregtech ed IC2.
 
 ## Rocce
-![image](https://user-images.githubusercontent.com/12469744/102709257-2144df00-42a9-11eb-83a5-aa064a03c98b.png)
+![image](https://user-images.githubusercontent.com/12469744/102725737-4113eb80-4319-11eb-81fa-c5c3dffdb332.png)
 
 Le Rocce sono il punto di partenza di tutta la mod. Esistono vari tipi di rocce, tra cui:
 
@@ -27,7 +27,7 @@ Le Rocce sono il punto di partenza di tutta la mod. Esistono vari tipi di rocce,
 * Sandstone vanilla
 
 ## Minerali
-![image](https://user-images.githubusercontent.com/12469744/102709266-36217280-42a9-11eb-8ced-ee82b6057893.png)
+![image](https://user-images.githubusercontent.com/12469744/102725713-0dd15c80-4319-11eb-8e36-ef14cc4a8bf8.png)
 
 I Minerali sono contenuti nelle Rocce e vengono estratti con vari processi. Generalmente i processi richiedono la frantumazione della roccia in un apposito macchinario.
 
@@ -48,6 +48,8 @@ Nella EnhGeo esistono questi minerali:
 
 ## Materiali
 
+![image](https://user-images.githubusercontent.com/12469744/102725730-35282980-4319-11eb-9d7b-7656decdbaff.png)
+
 Le Rocce possono essere lavorate per ottenere materiali da costruzione (rocce ornamentali o dimension stones).
 
 Nella EnhGeo si trovano questi materiali:
@@ -62,15 +64,15 @@ Nella EnhGeo si trovano questi materiali:
 * Quarzite incisa
 * Tetto in fibrocemento
 
-![image](https://user-images.githubusercontent.com/12469744/102709261-2efa6480-42a9-11eb-840c-ff25d041baf5.png)
 
 ## Radiologia
+
+![image](https://user-images.githubusercontent.com/12469744/102725722-1b86e200-4319-11eb-870b-798217d497d6.png)
 
 Una parte interessante della geologia è la ricerca di materiali fissili, utili per l'utilizzo in reattori nucleari.
 
 La EnhGeo aggiunge alcune celle di combustibile e tutta la catena di arricchimento realistica partendo dall'uraninite (pechblenda)
 
-![image](https://user-images.githubusercontent.com/12469744/102709278-476a7f00-42a9-11eb-88a7-9c8885991683.png)
 
 ## Altro
 
