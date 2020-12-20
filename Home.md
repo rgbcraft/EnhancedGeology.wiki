@@ -74,6 +74,7 @@ La EnhGeo aggiunge alcune celle di combustibile e tutta la catena di arricchimen
 
 ## Altro
 
+![image](https://user-images.githubusercontent.com/12469744/102725702-fe521380-4318-11eb-917c-6ad5cba28d28.png)
+
 Tutto ciò che non rientra nelle precedenti categorie.
 
-![image](https://user-images.githubusercontent.com/12469744/102709271-40dc0780-42a9-11eb-9e6f-d08fb6c92e91.png)
