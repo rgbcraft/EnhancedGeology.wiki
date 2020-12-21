@@ -20,11 +20,15 @@ Rocce o materiali che conducono meglio la corrente come ad esempio i metalli (ma
 
 Se la conduttanza è troppo bassa per essere misurata, lo strumento mostra *OL* (Open Loop, circuito aperto)
 
+Sotto un valore normale di conduttanza (circa 0.3 µS/m) lo strumento mostra un valore giallo, sopra rosso.
+
 ### Radioattività
 
 Si misura con il [Contatore Geiger](Contatore-Geiger) e si esprime in microsievert per ora (µSv/h).
 
 In presenza di minerali radioattivi, la radioattività sale, ma bisogna tenere conto anche della radiazione di fondo che conta per circa 0.08-0.14 µSv/h.
+
+**ATTENZIONE:** Nel caso lo strumento mostri il valore in rosso, significa che **la radiazione è sopra il livello di guardia** e che oltre quel limite, il tubo Geiger-Müller potrebbe saturare e dare valori sensibilmente inferiori al normale.
 
 ## Come effettuare un rilevamento
 
