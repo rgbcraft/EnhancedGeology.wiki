@@ -22,7 +22,7 @@ Se la conduttanza è troppo bassa per essere misurata, lo strumento mostra *OL* 
 
 ### Radioattività
 
-Si misura con il [Contatore-Geiger](Contatore Geiger) e si esprime in microsievert per ora (µSv/h).
+Si misura con il [Contatore Geiger](Contatore-Geiger) e si esprime in microsievert per ora (µSv/h).
 
 In presenza di minerali radioattivi, la radioattività sale, ma bisogna tenere conto anche della radiazione di fondo che conta per circa 0.08-0.14 µSv/h.
 
