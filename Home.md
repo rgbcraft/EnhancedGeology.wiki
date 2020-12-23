@@ -86,6 +86,7 @@ Include anche i seguenti attrezzi e strumenti:
 * [Gravimentro](Gravimetro)
 * [Conduttimetro](Conduttimetro)
 * [Contatore Geiger](Contatore-Geiger)
+* [Bateia (Gold Pan)](Bateia)
 
 Per ulteriori informazioni circa l'uso degli strumenti si rimanda alla pagina dedicata al [Rilevamento geologico](Rilevamento-geologico).
 
