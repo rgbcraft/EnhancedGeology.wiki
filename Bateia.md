@@ -6,6 +6,7 @@ Strumento principe durante le corse all'oro del diciannovesimo secolo, la Bateia
 2. Fare clic destro sul fondo del fiume **stando in acqua**, e mantenere il pulsante destro del mouse premuto
 3. La barra di "consumo" della bateia si svuoterà progressivamente indicando il progressivo riempimento con i sedimenti
 4. Una volta che la barra è completamente vuota, apparirà un messaggio che invita a "svuotare" la bateia. Per farlo, inserirla nel crafting (basta quello dell'inventario). Si otterranno circa 3-5 pepite d'oro!
+5. La bateia restituita dopo lo "svuotamento" è perfettamente identica ad una nuova e può subito essere riutilizzata.
 
 ## Note ed avvertenze
 
